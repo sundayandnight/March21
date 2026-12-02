@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cafe March 21 — Korean-Canadian Specialty Coffee in Downtown Windsor</title>
 <meta name="description" content="Cafe March 21 is a Korean-Canadian specialty coffee house at 480 Pelissier St in downtown Windsor: pour-over, siphon and cold brew, seasonal house drinks, and ramen until 4pm. Open Mon–Sat 10am–4pm, closed Sunday.">
-<meta name="theme-color" content="#1F3A2E">
+<meta name="color-scheme" content="light dark">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F3A2E" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1611" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
@@ -23,7 +25,7 @@
 {"@type":"Question","name":"Where can I buy coffee gear or Smiski in Windsor?","acceptedAnswer":{"@type":"Answer","text":"At Cafe March 21’s shop: AeroPress, Chemex, Hario, Kalita, Fellow and Timemore, plus Smiski, Baggu, Dulton and Peanuts — in store and online, shipped Canada-wide."}}]}
 </script>
 <style>
-:root{--ink:#1F3A2E;--ink2:#3D5A4C;--paper:#F7F3E8;--card:#FFFDF8;--pink:#F3C6D0;--rose:#A3324F;--leaf:#CFE3C2;--line:#C9D6C3;--dot:#6F9A82;--veg:#2F6B3A;--serif:'Gowun Batang',Georgia,serif;--sans:'IBM Plex Sans KR',system-ui,-apple-system,'Segoe UI',sans-serif}
+:root{color-scheme:light dark;--ink:#1F3A2E;--ink2:#3D5A4C;--paper:#F7F3E8;--card:#FFFDF8;--pink:#F3C6D0;--rose:#A3324F;--leaf:#CFE3C2;--line:#C9D6C3;--dot:#6F9A82;--veg:#2F6B3A;--deep:#1F3A2E;--on-deep:#F7F3E8;--on-blossom:#1F3A2E;--signal:#A3324F;--on-signal:#FFFDF8;--track:#2C4A3C;--lift:0 10px 24px -12px rgba(31,58,46,.45);--ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.56,.64,1);--serif:'Gowun Batang',Georgia,serif;--sans:'IBM Plex Sans KR',system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);-webkit-text-size-adjust:100%}
@@ -37,29 +39,29 @@ h1,h2,h3{font-family:var(--serif);font-weight:700;margin:0}
 p{margin:0}
 .eyebrow{font-size:13px;letter-spacing:.2em;font-weight:600;color:var(--rose);text-transform:uppercase}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 26px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
-.btn.solid{background:var(--ink);color:var(--paper)}.btn.solid:hover{color:var(--pink)}
+.btn.solid{background:var(--deep);color:var(--on-deep)}.btn.solid:hover{color:var(--pink)}
 .btn.line{background:transparent}
 .framed{border:6px solid var(--card);box-shadow:0 0 0 1px var(--ink);object-fit:cover;width:100%}
-.leader{display:flex;gap:10px;align-items:baseline}.leader .d{flex:1;border-bottom:2px dotted var(--dot);min-width:16px}
-.tag{display:inline-block;background:var(--pink);color:var(--ink);font-size:11px;font-weight:600;letter-spacing:.06em;padding:2px 8px;margin-right:8px}
+.leader{display:flex;gap:10px;align-items:baseline}.leader>b{white-space:nowrap}.leader .d{flex:1;border-bottom:2px dotted var(--dot);min-width:16px}
+.tag{display:inline-block;background:var(--pink);color:var(--on-blossom);font-size:12px;font-weight:600;letter-spacing:.06em;padding:2px 8px;margin-right:8px}
 .veg{color:var(--veg);font-weight:600}
 section{scroll-margin-top:8px}
 
 /* status + header */
-.status{background:var(--rose);color:var(--card);font-size:13px;font-weight:500}
+.status{background:var(--signal);color:var(--on-signal);font-size:13px;font-weight:500}
 .status .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding-top:9px;padding-bottom:9px}
 .hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px;border-bottom:3px double var(--ink)}
 .logo{display:flex;align-items:center;gap:14px;text-decoration:none}
-.logo .mark{width:56px;height:56px;border-radius:50%;background:var(--ink);color:var(--pink);display:flex;align-items:center;justify-content:center;font:700 20px var(--serif);flex:none}
+.logo .mark{width:56px;height:56px;border-radius:50%;background:var(--deep);color:var(--pink);display:flex;align-items:center;justify-content:center;font:700 20px var(--serif);flex:none}
 .logo .nm{display:flex;flex-direction:column;line-height:1.1}.logo .nm b{font:700 26px var(--serif)}.logo .nm span{font-size:13px;letter-spacing:.2em}
-.nav{display:flex;flex-wrap:wrap;gap:4px 28px;font-weight:600;font-size:15px}.nav a{text-decoration:none}.nav a small{display:none}
+.nav{display:flex;flex-wrap:wrap;gap:4px 16px;font-weight:600;font-size:15px}.nav a{text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}.nav a small{display:none}
 .burger{display:none;width:44px;height:44px;border:2px solid var(--ink);border-radius:4px;background:var(--paper);align-items:center;justify-content:center;padding:0}
 .quick{display:none}
 
 /* hero */
 .hero{padding:56px 0 48px;text-align:center}
 .hero .wrap{display:flex;flex-direction:column;align-items:center;gap:22px}
-.ribbon{background:var(--leaf);padding:6px 18px;font-size:13px;font-weight:600;letter-spacing:.14em;transform:rotate(-2deg)}
+.ribbon{background:var(--leaf);color:var(--on-blossom);padding:6px 18px;font-size:13px;font-weight:600;letter-spacing:.14em;transform:rotate(-2deg)}
 .hero h1{font-size:96px;line-height:1;max-width:1080px}
 .hero h1 em{font-style:normal;color:var(--rose)}
 .hero .ko{font:24px var(--serif);letter-spacing:.12em;color:var(--ink2)}
@@ -69,7 +71,7 @@ section{scroll-margin-top:8px}
 .photos{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
 .photos img{height:380px}.photos img:first-child{transform:rotate(-1.5deg)}.photos img:last-child{transform:rotate(1.5deg)}
 
-.proof{background:var(--ink);color:var(--paper)}
+.proof{background:var(--deep);color:var(--on-deep)}
 .proof .wrap{display:flex;flex-wrap:wrap;justify-content:space-around;gap:14px 40px;padding-top:22px;padding-bottom:22px;font-size:15px;font-weight:500}
 .proof b{color:var(--pink)}
 
@@ -79,11 +81,11 @@ section{scroll-margin-top:8px}
 .story h2{font-size:52px;line-height:1.08}.story .txt p:not(.eyebrow){font-size:18px}
 .story .pic{flex:1 1 400px;position:relative}
 .story .pic img{width:100%;height:460px;object-fit:cover;border-radius:230px 230px 0 0}
-.badge{position:absolute;right:-12px;top:24px;width:120px;height:120px;border-radius:50%;background:var(--rose);color:var(--card);display:flex;align-items:center;justify-content:center;text-align:center;font:700 16px/1.2 var(--serif);transform:rotate(10deg)}
+.badge{position:absolute;right:-12px;top:24px;width:120px;height:120px;border-radius:50%;background:var(--signal);color:var(--on-signal);display:flex;align-items:center;justify-content:center;text-align:center;font:700 16px/1.2 var(--serif);transform:rotate(10deg)}
 
 /* menu board */
 .board-wrap{padding-bottom:88px}
-.board{background:var(--ink);color:var(--paper);border-radius:6px;padding:56px;display:flex;flex-direction:column;gap:36px;box-shadow:inset 0 0 0 8px var(--ink),inset 0 0 0 10px var(--pink)}
+.board{background:var(--deep);color:var(--on-deep);border-radius:6px;padding:56px;display:flex;flex-direction:column;gap:36px;box-shadow:inset 0 0 0 8px var(--deep),inset 0 0 0 10px var(--pink)}
 .board .head{text-align:center;display:flex;flex-direction:column;gap:8px}.board .eyebrow{color:var(--pink)}
 .board h2{font-size:52px;line-height:1.05}
 .drinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 64px}
@@ -106,9 +108,9 @@ section{scroll-margin-top:8px}
 .p-short{display:none}
 
 /* shop */
-.shop{background:var(--pink)}
+.shop{background:var(--pink);color:var(--on-blossom)}.shop .acc>div{color:var(--ink)}
 .shop .wrap{padding-top:80px;padding-bottom:80px;display:flex;flex-direction:column;gap:32px}
-.shop .head{text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}.shop .eyebrow{color:var(--ink)}
+.shop .head{text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}.shop .eyebrow{color:var(--on-blossom)}
 .shop h2{font-size:52px;line-height:1.05}.shop .head p:last-child{max-width:620px}
 .shop .wall{display:none}
 .acc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -135,9 +137,9 @@ section{scroll-margin-top:8px}
 .qs button{width:100%;background:none;border:0;padding:0 0 6px;text-align:left;font:600 18px var(--sans);display:flex;justify-content:space-between;gap:12px;cursor:default}
 .qs button .sg{display:none;font-size:22px;font-weight:400}
 
-footer{background:var(--ink);color:var(--paper)}
+footer{background:var(--deep);color:var(--on-deep)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:24px 32px;justify-content:space-between;align-items:center;padding-top:48px;padding-bottom:48px;font-size:14px}
-footer a{color:var(--paper)}
+footer a{color:var(--on-deep)}
 footer .nm{font:700 28px var(--serif)}footer .nm span{font-size:16px;color:var(--pink)}
 .concept{border-top:1px solid var(--ink2)}.concept .wrap{padding-top:16px;padding-bottom:16px;font-size:12px;color:#C9D6C3}
 
@@ -148,14 +150,14 @@ footer .nm{font:700 28px var(--serif)}footer .nm span{font-size:16px;color:var(-
 .hdr .wrap{padding-top:14px;padding-bottom:14px}
 .logo .mark{width:44px;height:44px;font-size:16px}.logo .nm b{font-size:20px}.logo .nm span{font-size:11px}
 .burger{display:flex}
-.nav{display:none;position:absolute;left:0;right:0;top:100%;z-index:10;background:var(--ink);flex-direction:column;gap:0;padding:8px 20px 20px}
+.nav{display:none;position:absolute;left:0;right:0;top:100%;z-index:10;background:var(--deep);flex-direction:column;gap:0;padding:8px 20px 20px}
 .nav.open{display:flex}
-.nav a{color:var(--paper);font:400 24px var(--serif);padding:12px 0;border-bottom:1px solid var(--ink2)}.nav a:last-child{border:0}
+.nav a{color:var(--on-deep);font:400 24px var(--serif);padding:12px 0;border-bottom:1px solid var(--ink2)}.nav a:last-child{border:0}
 .nav a small{display:inline;font:13px var(--sans);color:var(--pink);margin-left:6px}
 .hdr{position:relative}
 .quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px 20px;font-size:13px;font-weight:600}
 .quick a{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:2px solid var(--ink);border-radius:4px;text-decoration:none}
-.quick a:first-child{background:var(--ink);color:var(--paper)}
+.quick a:first-child{background:var(--deep);color:var(--on-deep)}
 .hero{padding:24px 0 8px}.hero .wrap{gap:14px}
 .ribbon{font-size:11px;padding:5px 12px;letter-spacing:.12em}
 .hero h1{font-size:44px;line-height:1.05}.hero .ko{font-size:18px}.hero .lede{font-size:16px}
@@ -170,13 +172,13 @@ footer .nm{font:700 28px var(--serif)}footer .nm span{font-size:16px;color:var(-
 .story h2{font-size:34px}.story .txt p:not(.eyebrow){font-size:16px}
 .eyebrow{font-size:12px}
 .board-wrap{padding:0 12px 48px}
-.board{padding:32px 20px;gap:22px;box-shadow:inset 0 0 0 6px var(--ink),inset 0 0 0 8px var(--pink)}
+.board{padding:32px 20px;gap:22px;box-shadow:inset 0 0 0 6px var(--deep),inset 0 0 0 8px var(--pink)}
 .board h2{font-size:30px}.board .head p:last-child{font-size:14px}
 .drinks{grid-template-columns:1fr;gap:20px}.drinks h3{font-size:21px}.drinks p{font-size:14px}
 .brew{padding-top:22px;gap:14px}.brew-intro{flex-direction:column;gap:8px}.brew-intro h3{font-size:24px}.brew-intro p{font-size:14px}
-.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:#2C4A3C;padding:4px;border-radius:6px}
-.tabs button{min-height:44px;border:0;border-radius:4px;background:transparent;color:var(--paper);font-size:13px;font-weight:500;padding:6px}
-.tabs button[aria-selected=true]{background:var(--pink);color:var(--ink);font-weight:600}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--track);padding:4px;border-radius:6px}
+.tabs button{min-height:44px;border:0;border-radius:4px;background:transparent;color:var(--on-deep);font-size:13px;font-weight:500;padding:6px}
+.tabs button[aria-selected=true]{background:var(--pink);color:var(--on-blossom);font-weight:600}
 .panes{display:block;font-size:14px}.pane{display:none}.pane.on{display:block}.pane h4{display:none}
 .lunch .wrap{flex-direction:column;align-items:stretch;gap:14px;padding-bottom:48px}
 .lunch .pic,.lunch .txt{flex:none}.lunch .pic img{width:240px;margin:0 auto}
@@ -201,15 +203,61 @@ footer .nm{font:700 28px var(--serif)}footer .nm span{font-size:16px;color:var(-
 .qs p{display:none;padding-bottom:16px;font-size:14px}.qs .open p{display:block}
 footer .wrap{flex-direction:column;align-items:flex-start;gap:10px;padding-top:32px;padding-bottom:32px}footer .nm{font-size:24px}
 }
+/* ---------- appearance: dark ---------- */
+@media (prefers-color-scheme:dark){
+:root{--ink:#EEE8DA;--ink2:#B9C7BE;--paper:#121E19;--card:#1A2A23;--rose:#F08FA8;--leaf:#A9CDA0;--line:#33463D;--dot:#5E8A72;--veg:#8FD19E;--deep:#0C1611;--on-deep:#EEE8DA;--on-blossom:#12211A;--signal:#8E2A45;--on-signal:#FFFDF8;--track:#1F3A2E;--pink:#E9B5C2;--lift:0 12px 28px -12px rgba(0,0,0,.7)}
+.framed{box-shadow:0 0 0 1px #33463D}
+.btn.solid{background:var(--pink);color:var(--on-blossom);border-color:var(--pink)}.btn.solid:hover{color:var(--on-blossom)}
+.shop .btn.solid{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
+.quick a:first-child{background:var(--pink);color:var(--on-blossom);border-color:var(--pink)}.quick a:first-child svg{stroke:var(--on-blossom)}
+}
+/* ---------- increased contrast ---------- */
+@media (prefers-contrast:more){
+:root{--ink2:var(--ink);--line:var(--ink);--dot:var(--ink)}
+.btn,.acc>div,.ticket{border-width:3px}
+}
+
+/* ---------- motion: small, brief, pointer-only, optional ---------- */
+.mark{position:relative;overflow:hidden}
+.mark .m-a,.mark .m-b{display:block;transition:transform .32s var(--ease),opacity .32s var(--ease)}
+.mark .m-b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:24px;transform:translateY(100%);opacity:0}
+.btn{transition:transform .18s var(--ease),box-shadow .18s var(--ease),background-color .18s var(--ease),color .18s var(--ease)}
+.btn:active{transform:translateY(1px) scale(.98)}
+.quick a,.tabs button,.acc button,.qs button{transition:transform .14s var(--ease),background-color .18s var(--ease)}
+.quick a:active,.acc button:active,.qs button:active{transform:scale(.97)}
+.acc .sg,.qs .sg{display:inline-block;transition:transform .24s var(--ease)}
+.acc .open .sg,.qs .open .sg{transform:rotate(180deg)}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) and (min-width:761px){
+ .logo:hover .m-a{transform:translateY(-100%);opacity:0}
+ .logo:hover .m-b{transform:translateY(0);opacity:1}
+ .nav a{background:linear-gradient(currentColor,currentColor) left calc(100% - 8px)/0 2px no-repeat;transition:background-size .24s var(--ease),color .18s}
+ .nav a:hover{background-size:calc(100% - 12px) 2px;background-position:6px calc(100% - 8px);color:var(--rose)}
+ .btn.solid:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--leaf)}
+ .shop .btn.solid:hover{box-shadow:4px 4px 0 var(--card)}
+ .btn.line:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--leaf)}
+ .photos img{transition:transform .42s var(--spring),box-shadow .3s var(--ease)}
+ .photos img:hover{transform:rotate(0) translateY(-6px) scale(1.015)!important;box-shadow:0 0 0 1px var(--ink),var(--lift)}
+ .story .pic .badge{transition:transform .5s var(--spring)}
+ .story .pic:hover .badge{transform:rotate(-6deg) scale(1.06)}
+ .lunch .pic img{transition:transform .6s var(--ease)}
+ .lunch .pic:hover img{transform:rotate(-8deg)}
+ footer a{text-decoration-thickness:1px;text-underline-offset:3px;transition:text-underline-offset .2s var(--ease),color .2s}
+ footer a:hover{text-underline-offset:6px;color:var(--pink)}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+ .acc .sg,.qs .sg{transform:none!important}
+}
 </style>
 </head>
 <body>
-<div style="background:#13231C;color:#F3C6D0;font:600 12px/1.4 'IBM Plex Sans KR',system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:8px 16px">CONCEPT PREVIEW · Not the official Cafe March 21 website · Spring Dabang direction, Dec 2026</div>
+<div class="concept-bar" style="background:#13231C;color:#F3C6D0;font:600 12px/1.4 'IBM Plex Sans KR',system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:8px 16px">CONCEPT PREVIEW · Not the official Cafe March 21 website · Spring Dabang direction, Dec 2026</div>
 
 <div class="status"><div class="wrap"><span id="status">Mon–Sat 10am–4pm · Sunday closed</span><span class="addr">480 Pelissier St, Windsor · <a href="tel:+15199193265" style="color:inherit">519-919-3265</a></span></div></div>
 
 <header class="hdr"><div class="wrap">
-<a class="logo" href="#top"><span class="mark">321</span><span class="nm"><b>Cafe March 21</b><span lang="ko">카페 삼월이십일일</span></span></a>
+<a class="logo" href="#top"><span class="mark" aria-hidden="true"><span class="m-a">321</span><span class="m-b" lang="ko">봄</span></span><span class="nm"><b>Cafe March 21</b><span lang="ko">카페 삼월이십일일</span></span></a>
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path id="burger-path" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <nav class="nav" id="nav" aria-label="Main">
 <a href="#drinks">Drinks<small lang="ko">음료</small></a><a href="#lunch">Lunch<small lang="ko">점심</small></a><a href="#shop">Shop<small lang="ko">가게</small></a><a href="#story">About us<small lang="ko">우리 이야기</small></a><a href="#visit">Visit<small lang="ko">오시는 길</small></a><a href="#faq">FAQ<small lang="ko">자주 묻는 질문</small></a>
@@ -256,10 +304,10 @@ footer .wrap{flex-direction:column;align-items:flex-start;gap:10px;padding-top:3
 <div class="head"><p class="eyebrow"><span lang="ko">음료</span> · House drinks</p><h2>Simple, seasonal, made to order.</h2><p>A short list, changed with the season and made one at a time.</p></div>
 <div class="drinks">
 <div><div class="leader"><h3>Koreano</h3><span class="d"></span><b>$6.75</b></div><p><span class="tag">SIGNATURE</span>Since opening day. Balanced, smooth — also canned to take home.</p></div>
-<div><div class="leader"><h3>Ube Matcha Latte</h3><span class="d"></span><b>Ask</b></div><p><span class="tag">FAVOURITE</span>Violet ube under whisked matcha. Seasonal.</p></div>
-<div><div class="leader"><h3>Gochujang Caramel Latte</h3><span class="d"></span><b>Ask</b></div><p><span class="tag">SEASONAL</span>House caramel, gentle heat. Sweet first, heat second.</p></div>
+<div><div class="leader"><h3>Ube Matcha Latte</h3><span class="d"></span><b>Ask at bar</b></div><p><span class="tag">FAVOURITE</span>Violet ube under whisked matcha. Seasonal.</p></div>
+<div><div class="leader"><h3>Gochujang Caramel Latte</h3><span class="d"></span><b>Ask at bar</b></div><p><span class="tag">SEASONAL</span>House caramel, gentle heat. Sweet first, heat second.</p></div>
 <div><div class="leader"><h3>Miso Caramel &amp; Sweet Potato</h3><span class="d"></span><b style="white-space:nowrap">from $7.35</b></div><p>Savoury-sweet lattes, alongside tiramisu and cheesecake lattes.</p></div>
-<div><div class="leader"><h3>Strawberry &amp; Raspberry Matcha</h3><span class="d"></span><b>Board</b></div><p>Plus a raspberry latte; tangerine and coconut cloud in season.</p></div>
+<div><div class="leader"><h3>Strawberry &amp; Raspberry Matcha</h3><span class="d"></span><b>See board</b></div><p>Plus a raspberry latte; tangerine and coconut cloud in season.</p></div>
 <div><div class="leader"><h3>The matcha program</h3><span class="d"></span><b>—</b></div><p>Whisked to order, never from a mix: plain, ube, strawberry or raspberry.</p></div>
 </div>
 <div class="brew">
@@ -384,7 +432,7 @@ function accordion(sel,single){
 var items=[].slice.call(document.querySelectorAll(sel));
 items.forEach(function(it){var btn=it.querySelector('button');btn.addEventListener('click',function(){if(!mq.matches)return;var o=!it.classList.contains('open');if(single)items.forEach(function(x){set(x,false)});set(it,o)})});
 function set(it,o){it.classList.toggle('open',o);var btn=it.querySelector('button');btn.setAttribute('aria-expanded',o);btn.querySelector('.sg').textContent=o?'−':'+';}
-function sync(){items.forEach(function(it){var btn=it.querySelector('button');if(!mq.matches){btn.setAttribute('aria-expanded','true');}else{btn.setAttribute('aria-expanded',it.classList.contains('open'));}})}
+function sync(){items.forEach(function(it){var btn=it.querySelector('button');if(!mq.matches){btn.removeAttribute('aria-expanded');btn.tabIndex=-1;}else{btn.tabIndex=0;btn.setAttribute('aria-expanded',it.classList.contains('open'));}})}
 sync();return sync;
 }
 var s1=accordion('.acc>div',false),s2=accordion('.qs>div',true);
